@@ -23,8 +23,7 @@ from pathlib import Path
 MAX_CHARS = 120
 
 EXPECTED = (
-    "Don't wait to feel ready. Do one small thing badly today, "
-    "and let tomorrow find you already moving."
+    "Ask the barista to spell your new name on the cup."
 )
 
 

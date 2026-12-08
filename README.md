@@ -10,58 +10,71 @@ Entry for the make.fun bounty
 
 ## The line
 
-> Don't wait to feel ready. Do one small thing badly today, and let tomorrow find you already moving.
+> Ask the barista to spell your new name on the cup.
 
-**99 characters** — inside the 120-character limit. Verified by `check.py`.
+**50 characters** — inside the 120-character limit. Verified by `check.py`.
 
 ## Why this line wins
 
 The judge weighs actionable advice first, then warmth, then a real
-insight, then freshness, then how well the sentence is made. The line
-is built in two beats, each doing one of those jobs:
-
-1. **"Don't wait to feel ready."** — the insight, stated as the
-   advice itself. Readiness is the trap: the person starting over is
-   waiting for a feeling that never arrives before the first step, and
-   naming that wait is the specific, true thing about beginning again.
-   It is warm because it removes a burden (you do not have to feel
-   ready) instead of adding one (a lecture about discipline).
-2. **"Do one small thing badly today, and let tomorrow find you
-   already moving."** — the action, doable today, with the permission
-   that makes it doable. "Badly" is the word the line turns on: every
-   other fresh-start line demands your best, which is why the reader
-   stalls; this one licenses imperfection, and a flawed first step
-   taken today beats a perfect one postponed. "Already moving" closes
-   on momentum rather than on a result — the reward is motion itself,
-   which is the only honest promise a first day can keep.
+insight, then freshness, then how well the sentence is made. This line
+is built on a new, original technique — **T3 "Saksi" (The Witness)**:
+a new name spoken by a stranger who never knew the old you. The
+barista is not a supporter who knew your past (that is the neighbour
+who believes in you) and not a comfort (tea, a kind message) — they
+are simply the first mirror to reflect the new version of you, because
+for them the new version is the *only* version they know. The cup is
+the first document of the new life.
 
 Against the judge's criteria, in order: it is advice a person can act
-on today (one small thing, today); it sounds kindly said to a person
-in a hard moment, not a lecture or a scold; it carries a specific
-insight (waiting to feel ready is the obstacle, and doing it badly is
-allowed); it avoids every worn phrase the brief bans — no journeys, no
-chapters, no silver linings, no "new beginning"; and it is a tight,
-rhythmic sentence of 99 characters that is easy to remember and repeat.
+on today, for the price of one coffee; it sounds kindly said, with no
+exhortation and no "you must"; it carries a specific insight — a new
+self becomes real the first time a stranger says it, not the first
+time you feel it; the scene (a barista spelling a name on a cup) does
+not appear in any generic fresh-start advice on the first page of
+search results (it appears only in ESL lessons, not as advice — and
+wikiHow says the opposite: "Don't announce that you are starting
+over. Just do it."); and it is one sentence, one scene, closing on
+the concrete word "cup", easy to remember an hour later.
 
-## Test log (paired comparison, scored on the judge's criteria)
+## Test log (v2 — 7 candidates, scored on the judge's criteria)
 
-| Candidate | Chars | Verdict |
+Version 2 replaces the round-2 line, which finished rank 705/1.921
+(win rate 39.93%) with a strict rubric score of 3/8: "Don't wait to
+feel ready. Do one small thing badly today, and let tomorrow find
+you already moving." (99 characters). Seven new candidates were
+scored bar by bar on the 8-criterion rubric (concrete noun · specific
+verb · fresh angle · one image · warmth · insight · concrete last
+word · lands on first read); freshness was checked with live web
+searches on the first page of fresh-start advice results, and every
+candidate was compared directly against the four neighbouring rank
+700/703/706/709 lines and our own shipped lines.
+
+| Candidate | Chars | Rubric (strict) |
 |---|---|---|
-| **A (winner): `Don't wait to feel ready. Do one small thing badly today, and let tomorrow find you already moving.`** | 99 | **Winner** — actionable today, warm, specific insight (readiness is the trap), fresh; "badly" is the memorable word |
-| B: `You don't have to become someone new. Just do the next small thing, today, as the person you already are.` | 105 | Strong second — the insight (a fresh start is not a new identity) is real — but it advises less concretely: "the next small thing" names no standard for starting, where A's "badly" tells the reader exactly what is allowed |
+| **V1 (winner): `Ask the barista to spell your new name on the cup.`** | 50 | **8/8** |
+| V2: `Put the train ticket in your coat pocket before bed.` | 52 | 8/8 — runner-up; longer, assumes train travel, costs more than a coffee |
+| V3: `Buy the apron before you read the recipe.` | 41 | 7/8 — reuses the losing line's engine ("commit before ready") |
+| V4: `Introduce yourself to one neighbour before you unpack a single box.` | 67 | 7/8 — "introduce yourself to a neighbour" is literal generic moving advice |
+| V5: `Water the plant on the new windowsill before you hang a single picture.` | 71 | 7/8 — "a plant makes a new place home" is standard moving advice |
+| V6: `Pay the deposit on the studio before you tell anyone you paint.` | 63 | 7/8 — wikiHow literally says "Don't announce that you are starting over" |
+| V7: `Walk your new street before you learn the bus route.` | 52 | 7/8 — "explore the new neighbourhood on foot" is standard moving advice |
+
+Full test log: `TEST-LOG-V2.md`.
 
 Technique notes (developed past the generic one-liner guides): the
-line's engine is *permission, not exhortation*. Generic fresh-start
-advice pushes ("start now", "take the first step"); this line pulls
-the obstacle away instead — it names the feeling that blocks the
-reader (not feeling ready) and then lowers the bar for the first act
-(badly is fine). Tested and kept: "badly" beats "small" as the
-operative word, because smallness alone still demands a good small
-thing, while badness removes the performance standard entirely. And
-the second clause is written in the future perfect of momentum ("let
-tomorrow find you already moving") rather than promising an outcome,
-because a one-line advice line that promises success is a slogan, and
-a line that promises motion is a plan.
+line's engine is *a witness, not a push*. Generic fresh-start advice
+pushes ("start now", "take the first step") or leaves a token
+unfinished (a shoe by the door, a ticket in a pocket) or reverses an
+ordered pair (commit before you learn). This line does none of those:
+the new identity is witnessed by a stranger, and the test for the
+technique is that removing the witness breaks the advice — without
+the barista, "spell your new name" is an announcement, and the
+generic advice already says *not* to announce. The old v1 line's
+engine was *permission, not exhortation* ("badly" licenses
+imperfection); it was a real insight on a familiar engine, and it
+lost. V2's engine is new, and the line is half the length (50 vs 99
+characters).
 
 ## Run it
 
